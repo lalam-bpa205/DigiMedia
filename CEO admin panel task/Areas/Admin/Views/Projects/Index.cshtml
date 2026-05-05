@@ -1,6 +1,6 @@
 ﻿@model List<Project>
 <div>
-    <a asp-controller="Project" asp-action="Create" class="btn btn-primary">Add project</a>
+    <a asp-controller="Projects" asp-action="Create" class="btn btn-primary">Add project</a>
     <table class="table">
         <thead>
             <tr>
@@ -21,46 +21,40 @@
                     <td>@item.Title</td>
                     <td>@item.MajorName</td>
                     <td>
-                        <img style="width:40px; height:40px" src="~/assets/images//@item.ImageUrl" />
+                        <img style="width:80px; height:80px" src="~/assets/images//@item.ImageUrl" />
                     </td>
                     <td>
-                        @{
-                            if (item.IsDeleted == false)
-
-                            {
-                                <td class="text-success">Silinmeyib</td>
-                            }
-                            else
-                            {
-                                <td class="text-danger">Silinib</td>
-                            }
-
+                        @if (item.IsDeleted==false)
+                        {
+                            <span class="text-danger">Silinmeyib</span>
                         }
+                        else
+                        {
+                            <span class="text-success">Silinib</span>
+                        }
+                    </td>
                         <td>
-                            <a class="btn btn-warning">Update</a>
+                            <a asp-controller="Projects" asp-action="Update" asp-route-id="@item.Id" class="btn btn-warning">Update</a>
                         </td>
+
                         <td>
 
                             @{
                                 if (item.IsDeleted == false)
                                 {
-                                    <form asp-controller="Product" asp-action="Delete" asp-route-id="@item.Id" method="post">
+                                    <form asp-controller="Projects" asp-action="Delete" asp-route-id="@item.Id" method="post">
                                         <button class="btn btn-danger">Delete</button>
                                     </form>
                                 }
                                 else
                                 {
-                                    <form asp-controller="Product" asp-action="Restore" asp-route-id="@item.Id" method="post">
+                                    <form asp-controller="Projects" asp-action="Restore" asp-route-id="@item.Id" method="post">
                                         <button class="btn btn-success">Restore</button>
                                     </form>
                                 }
                             }
-
-
-
                         </td>
                     </tr>
-
                 }
             </tbody>
         </table>

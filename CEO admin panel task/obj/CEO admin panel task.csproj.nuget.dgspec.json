@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Lale\\source\\repos\\CEO admin panel task\\CEO admin panel task.csproj": {}
+    "C:\\Users\\Lale\\OneDrive\\Masaüstü\\DigiMediaTaskgit\\DigiMedia\\CEO admin panel task\\CEO admin panel task.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Lale\\source\\repos\\CEO admin panel task\\CEO admin panel task.csproj": {
+    "C:\\Users\\Lale\\OneDrive\\Masaüstü\\DigiMediaTaskgit\\DigiMedia\\CEO admin panel task\\CEO admin panel task.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Lale\\source\\repos\\CEO admin panel task\\CEO admin panel task.csproj",
+        "projectUniqueName": "C:\\Users\\Lale\\OneDrive\\Masaüstü\\DigiMediaTaskgit\\DigiMedia\\CEO admin panel task\\CEO admin panel task.csproj",
         "projectName": "CEO admin panel task",
-        "projectPath": "C:\\Users\\Lale\\source\\repos\\CEO admin panel task\\CEO admin panel task.csproj",
+        "projectPath": "C:\\Users\\Lale\\OneDrive\\Masaüstü\\DigiMediaTaskgit\\DigiMedia\\CEO admin panel task\\CEO admin panel task.csproj",
         "packagesPath": "C:\\Users\\Lale\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Lale\\source\\repos\\CEO admin panel task\\obj\\",
+        "outputPath": "C:\\Users\\Lale\\OneDrive\\Masaüstü\\DigiMediaTaskgit\\DigiMedia\\CEO admin panel task\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

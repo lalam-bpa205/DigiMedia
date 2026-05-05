@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "19pMKwaddoQ=",
+  "dgSpecHash": "z3khL7b8j/E=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Lale\\source\\repos\\CEO admin panel task\\CEO admin panel task.csproj",
+  "projectFilePath": "C:\\Users\\Lale\\OneDrive\\Masaüstü\\DigiMediaTaskgit\\DigiMedia\\CEO admin panel task\\CEO admin panel task.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Lale\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\Lale\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

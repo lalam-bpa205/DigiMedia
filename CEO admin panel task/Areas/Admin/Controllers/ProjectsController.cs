@@ -22,12 +22,14 @@ namespace CEO_admin_panel_task.Areas.Admin.Controllers
             return View();
         }
         [HttpPost]
-        public IActionResult Create(Project project)
+        public IActionResult Create(Project projects)
         {
-            _db.Projects.Add(project);
+            if (!ModelState.IsValid) return View();
+            _db.Projects.Add(projects);
             _db.SaveChanges();
             return RedirectToAction(nameof(Index));
         }
+
         //[HttpPost]
         //public IActionResult Delete(int? id)
         //{
@@ -36,11 +38,12 @@ namespace CEO_admin_panel_task.Areas.Admin.Controllers
         //    _db.SaveChanges();
         //    return RedirectToAction(nameof(Index));
         //}
+
         [HttpPost]
         public IActionResult Delete(int? id)
         {
-            Project project=_db.Projects.Find(id);
-            project.IsDeleted =true;
+            Project projects=_db.Projects.Find(id);
+            projects.IsDeleted =true;
             _db.SaveChanges();
             return RedirectToAction(nameof(Index));
         }
@@ -48,8 +51,25 @@ namespace CEO_admin_panel_task.Areas.Admin.Controllers
         [HttpPost]
         public IActionResult Restore(int? id)
         {
-            Project project = _db.Projects.Find(id);
-            project.IsDeleted = false;
+            Project projects = _db.Projects.Find(id);
+            projects.IsDeleted = false;
+            _db.SaveChanges();
+            return RedirectToAction(nameof(Index));
+        }
+        public IActionResult Update(int? id)
+        {
+            Project projects=_db.Projects.Find(id);
+            return View(projects);
+        }
+
+        [HttpPost]
+        public IActionResult Update(Project projects)
+        {
+            if (!ModelState.IsValid) return View();
+            Project oldProjects = _db.Projects.Find(projects.Id);
+            oldProjects.ImageUrl = projects.ImageUrl;
+            oldProjects.Title = projects.Title;
+            oldProjects.MajorName = projects.MajorName;
             _db.SaveChanges();
             return RedirectToAction(nameof(Index));
         }
